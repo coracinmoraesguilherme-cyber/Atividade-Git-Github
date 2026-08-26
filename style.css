@@ -1,0 +1,11 @@
+.imagem {
+    position: absolute;
+    margin-left: 300px;
+    margin-top: 50px;
+    width: 300px;
+}
+body {
+    background-color:rgb(61, 61, 61);
+    color:white;
+    font-family: sans-serif;
+}
